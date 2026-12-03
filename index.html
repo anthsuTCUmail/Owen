@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102c4c">
+  <meta name="description" content="Owen 的飛機維修基礎學習站：用短課程、互動練習與學習紀錄，逐步建立數理、電學、飛機系統與航空英文基礎。">
+  <title>Owen 的飛機維修基礎學習站</title>
+  <style>
+    :root{--navy:#102c4c;--blue:#1765a3;--sky:#eaf5ff;--line:#d9e6f1;--ink:#1e3042;--muted:#617487;--amber:#f2ae35;--green:#217a5a;--paper:#f6f9fc;--white:#fff;--shadow:0 8px 28px rgba(18,48,78,.08)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI","Noto Sans TC",sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}.shell{max-width:1220px;margin:auto;padding:0 24px}.topbar{background:var(--navy);color:white}.topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 24px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.02em}.brand-mark{width:42px;height:42px;border-radius:13px;background:var(--amber);display:grid;place-items:center;color:var(--navy);font-size:23px}.topbar small{color:#c8d8e7}.hero{padding:36px 0 24px;background:linear-gradient(125deg,#e8f5ff 0%,#f8fbff 57%,#fff4d9 100%);border-bottom:1px solid var(--line)}.hero-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:24px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--blue);font-weight:800;font-size:14px}.hero h1{font-size:clamp(30px,4vw,46px);line-height:1.14;margin:8px 0 12px;color:var(--navy)}.hero p{max-width:700px;color:#40566b;margin:0 0 18px}.hero-actions{display:flex;gap:10px;flex-wrap:wrap}.btn{border:0;border-radius:12px;padding:11px 16px;font-weight:750;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}.btn-primary{background:var(--navy);color:#fff}.btn-secondary{background:#fff;color:var(--navy);border:1px solid var(--line)}.hero-card{background:#fff;border:1px solid #d5e5f2;border-radius:18px;padding:18px;box-shadow:var(--shadow)}.hero-card-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.hero-card h2{font-size:17px;margin:0;color:var(--navy)}.progress-number{font-weight:850;color:var(--blue);font-size:14px}.progress-track{height:11px;background:#e7eef5;border-radius:999px;margin:14px 0 10px;overflow:hidden}.progress-fill{height:100%;width:0;background:linear-gradient(90deg,#2284c9,#56b4de);border-radius:999px;transition:width .35s}.hero-card p{font-size:14px;margin:0;color:var(--muted)}.nav-wrap{border-bottom:1px solid var(--line);background:#fff}.nav{display:flex;gap:8px;overflow-x:auto;padding-top:8px;padding-bottom:8px}.nav a{white-space:nowrap;text-decoration:none;color:#41576b;font-weight:700;padding:8px 12px;border-radius:10px}.nav a:hover,.nav a:focus{background:var(--sky);color:var(--blue)}main{padding:26px 0 50px}.section{margin:0 0 34px;scroll-margin-top:84px}.section-heading{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:15px}.section-heading h2{font-size:24px;line-height:1.25;color:var(--navy);margin:0}.section-heading p{margin:5px 0 0;color:var(--muted)}.tag{display:inline-flex;align-items:center;border-radius:999px;background:#edf5fb;color:#275b82;padding:5px 10px;font-size:13px;font-weight:750}.week-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.week-card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:15px;box-shadow:0 3px 12px rgba(18,48,78,.035)}.week-card strong{display:block;color:var(--navy);margin-bottom:3px}.week-card span{font-size:14px;color:var(--muted)}.time{display:inline-block;margin-top:9px;color:var(--blue)!important;font-size:13px!important;font-weight:800}.units-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.unit{background:#fff;border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow);overflow:hidden}.unit summary{list-style:none;cursor:pointer;padding:17px 18px;display:flex;align-items:center;gap:13px}.unit summary::-webkit-details-marker{display:none}.unit-icon{width:48px;height:48px;border-radius:14px;background:var(--sky);display:grid;place-items:center;font-size:24px;flex:none}.unit-title{flex:1}.unit-title h3{margin:0;color:var(--navy);font-size:18px}.unit-title p{margin:3px 0 0;color:var(--muted);font-size:14px}.unit-chevron{color:var(--blue);font-weight:900;font-size:20px;transition:transform .2s}.unit[open] .unit-chevron{transform:rotate(180deg)}.unit-body{padding:0 18px 18px;border-top:1px solid #edf2f6}.lesson-step{padding:14px 0;border-bottom:1px solid #edf2f6}.lesson-step:last-of-type{border-bottom:0}.lesson-step h4{margin:0 0 5px;color:#24435e;font-size:15px}.lesson-step p{margin:0;color:#40566b}.callout{margin-top:10px;border-left:4px solid var(--amber);background:#fff8e8;padding:10px 12px;border-radius:0 10px 10px 0;color:#59451d}.formula{display:inline-block;background:#edf6ff;border:1px solid #cfe2f2;color:#124d7d;border-radius:9px;padding:7px 11px;font-weight:850;letter-spacing:.02em;margin:6px 0}.quiz{background:#f5f9fc;border:1px solid #e2ecf4;border-radius:13px;padding:14px;margin-top:12px}.quiz h4{margin:0 0 8px}.choices{display:grid;gap:7px}.choice{display:flex;align-items:flex-start;gap:8px;background:white;border:1px solid #dce7ef;border-radius:10px;padding:9px 11px}.choice input{margin-top:5px;accent-color:var(--blue)}.quiz-actions{display:flex;align-items:center;gap:10px;margin-top:10px;flex-wrap:wrap}.feedback{min-height:25px;font-size:14px;font-weight:750}.feedback.good{color:var(--green)}.feedback.try{color:#9a5b08}.btn-small{padding:8px 12px;font-size:14px;border-radius:10px}.btn-check{background:var(--blue);color:white}.hint{margin-top:8px;color:var(--muted);font-size:14px}.hint summary{display:inline;list-style:disclosure-closed;padding:0;color:var(--blue);font-weight:700;cursor:pointer}.hint p{margin:6px 0 0}.unit-status{margin-left:auto;font-size:13px;font-weight:800;color:#7a8a99}.unit-status.done{color:var(--green)}.log-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:14px}.log-form,.log-list{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow)}.log-form h3,.log-list h3{margin:0 0 5px;color:var(--navy);font-size:18px}.log-form>p,.log-list>p{margin:0 0 14px;color:var(--muted);font-size:14px}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.field{margin-bottom:11px}.field label{display:block;font-size:14px;font-weight:750;color:#344e65;margin-bottom:5px}.field input,.field select,.field textarea{width:100%;border:1px solid #cbd9e5;border-radius:10px;padding:10px 11px;background:#fff;color:var(--ink)}.field textarea{min-height:82px;resize:vertical}.log-items{display:grid;gap:9px}.log-item{border:1px solid #e1eaf1;border-radius:11px;padding:11px 12px;display:grid;grid-template-columns:1fr auto;gap:8px}.log-item strong{display:block;color:var(--navy)}.log-item span,.log-item p{font-size:13px;color:var(--muted);margin:0}.log-item p{grid-column:1/-1;color:#465c70}.empty{background:#f5f9fc;border:1px dashed #cbd9e5;border-radius:11px;padding:18px;text-align:center;color:var(--muted)}.privacy-note{background:#eef6fb;border:1px solid #d7e7f2;color:#45637c;padding:12px 14px;border-radius:12px;font-size:14px;margin-top:12px}.footer{background:#102c4c;color:#d7e4ef;padding:22px 0;font-size:14px}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer strong{color:#fff}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);background:#173d5f;color:#fff;padding:10px 15px;border-radius:12px;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.2s;z-index:10}.toast.show{opacity:1;transform:translate(-50%,0)}
+    @media(max-width:850px){.hero-grid{grid-template-columns:1fr}.week-grid{grid-template-columns:repeat(2,1fr)}.units-grid{grid-template-columns:1fr}.log-layout{grid-template-columns:1fr}}
+    @media(max-width:560px){.shell{padding:0 15px}.topbar-inner{padding:11px 15px}.topbar small{display:none}.hero{padding:25px 0 20px}.hero h1{font-size:31px}.week-grid{grid-template-columns:1fr 1fr;gap:9px}.week-card{padding:12px}.section-heading{align-items:start;flex-direction:column}.form-row{grid-template-columns:1fr}.unit summary{padding:14px}.unit-body{padding:0 14px 14px}.footer-inner{display:block}.footer-inner span{display:block;margin-top:6px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <div class="brand"><div class="brand-mark" aria-hidden="true">✈</div><span>Owen 的飛機維修基礎學習站</span></div>
+      <small>從好奇開始，一步一步學會理解飛機</small>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="shell hero-grid">
+      <div>
+        <span class="eyebrow">✦ 自主學習任務站・入門版</span>
+        <h1>先學懂原理，<br>再看懂飛機。</h1>
+        <p>用短課程建立數理、電學、飛機系統與航空英文基礎。每週完成一點點，讓「喜歡飛機」慢慢變成能解釋、能推理的專業能力。</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#units">開始一個單元 <span aria-hidden="true">↓</span></a><a class="btn btn-secondary" href="#weekly">查看本週安排</a></div>
+      </div>
+      <aside class="hero-card" aria-label="學習進度">
+        <div class="hero-card-head"><h2>我的入門進度</h2><span class="progress-number" id="progress-count">0 / 4 單元</span></div>
+        <div class="progress-track" role="progressbar" aria-label="單元完成度" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0"><div class="progress-fill" id="progress-fill"></div></div>
+        <p id="progress-message">完成一個單元的小測驗，就能點亮一格進度。</p>
+      </aside>
+    </div>
+  </section>
+  <div class="nav-wrap"><nav class="shell nav" aria-label="主選單"><a href="#weekly">本週任務</a><a href="#units">四個入門單元</a><a href="#journal">學習紀錄</a></nav></div>
+
+  <main class="shell">
+    <section class="section" id="weekly">
+      <div class="section-heading"><div><h2>本週學習安排</h2><p>建議每週約 4–6 小時；可以拆成幾次短時間完成。</p></div><span class="tag">先試行 4 週，再一起調整</span></div>
+      <div class="week-grid">
+        <article class="week-card"><strong>數學、物理與電學</strong><span>計算、力學與電路基礎</span><span class="time">約 2 小時／週</span></article>
+        <article class="week-card"><strong>飛機系統知識</strong><span>認識機體、發動機或航電</span><span class="time">約 1 小時／週</span></article>
+        <article class="week-card"><strong>航空英文</strong><span>累積詞彙，讀簡短資料</span><span class="time">約 1 小時／週</span></article>
+        <article class="week-card"><strong>專題與學習紀錄</strong><span>模型、低電壓電路或模擬</span><span class="time">約 1–2 小時／週</span></article>
+      </div>
+    </section>
+
+    <section class="section" id="units">
+      <div class="section-heading"><div><h2>四個入門單元</h2><p>每次選一課，先讀概念，再試著解題。答對小測驗即可完成單元。</p></div><span class="tag">每課約 15–20 分鐘</span></div>
+      <div class="units-grid">
+        <details class="unit" id="unit-math">
+          <summary><span class="unit-icon" aria-hidden="true">📐</span><span class="unit-title"><h3>01｜數學與物理</h3><p>單位、力與運動：維修判斷的共同語言</p></span><span class="unit-status" id="status-math">尚未完成</span><span class="unit-chevron" aria-hidden="true">⌄</span></summary>
+          <div class="unit-body">
+            <div class="lesson-step"><h4>先理解：力和加速度</h4><p>可以把推購物車想成飛機受到推力：在質量相同時，作用力越大，加速度越大。物理量要連同單位一起看。</p><div class="formula">力 F ＝ 質量 m × 加速度 a</div><p>例：2 kg 的物體受到 3 m/s² 的加速度，力是 6 N。</p></div>
+            <div class="lesson-step"><h4>小練習</h4><p>先把 250 cm 換成公尺，再計算：質量 4 kg、加速度 2 m/s² 時，力是多少？</p><div class="callout">小提醒：100 cm ＝ 1 m；力的單位是牛頓（N）。</div></div>
+            <div class="quiz" data-unit="math" data-answer="b"><h4>自我檢核｜4 kg × 2 m/s² 等於多少？</h4><div class="choices"><label class="choice"><input type="radio" name="q-math" value="a"> 2 N</label><label class="choice"><input type="radio" name="q-math" value="b"> 8 N</label><label class="choice"><input type="radio" name="q-math" value="c"> 8 kg</label></div><div class="quiz-actions"><button class="btn btn-small btn-check" type="button">檢查答案</button><span class="feedback" aria-live="polite"></span></div><details class="hint"><summary>需要提示嗎？</summary><p>把質量 4 乘上加速度 2，並保留力的單位 N。</p></details></div>
+          </div>
+        </details>
+
+        <details class="unit" id="unit-electric">
+          <summary><span class="unit-icon" aria-hidden="true">⚡</span><span class="unit-title"><h3>02｜基礎電學</h3><p>電壓、電流與電阻：看懂最基本的電路關係</p></span><span class="unit-status" id="status-electric">尚未完成</span><span class="unit-chevron" aria-hidden="true">⌄</span></summary>
+          <div class="unit-body">
+            <div class="lesson-step"><h4>先理解：歐姆定律</h4><p>在簡單電路中，電壓、電流和電阻有固定關係。可以先把電壓想成推動電荷的力量，電阻則像限制電流的狹窄通道。</p><div class="formula">電壓 V ＝ 電流 I × 電阻 R</div><p>如果已知電壓與電阻，要找電流，就用 I ＝ V ÷ R。</p></div>
+            <div class="lesson-step"><h4>小練習</h4><p>一個簡單電路的電壓是 12 V、電阻是 4 Ω，電流是多少？</p><div class="callout">只用低電壓電池與安全的學習套件練習；不要拆修家用插座或真實航空設備。</div></div>
+            <div class="quiz" data-unit="electric" data-answer="c"><h4>自我檢核｜12 V ÷ 4 Ω 等於多少？</h4><div class="choices"><label class="choice"><input type="radio" name="q-electric" value="a"> 48 A</label><label class="choice"><input type="radio" name="q-electric" value="b"> 0.3 A</label><label class="choice"><input type="radio" name="q-electric" value="c"> 3 A</label></div><div class="quiz-actions"><button class="btn btn-small btn-check" type="button">檢查答案</button><span class="feedback" aria-live="polite"></span></div><details class="hint"><summary>需要提示嗎？</summary><p>使用 I ＝ V ÷ R，把 12 除以 4。</p></details></div>
+          </div>
+        </details>
+
+        <details class="unit" id="unit-systems">
+          <summary><span class="unit-icon" aria-hidden="true">✈️</span><span class="unit-title"><h3>03｜飛機系統</h3><p>先從看得見的部件，建立整架飛機的系統圖</p></span><span class="unit-status" id="status-systems">尚未完成</span><span class="unit-chevron" aria-hidden="true">⌄</span></summary>
+          <div class="unit-body">
+            <div class="lesson-step"><h4>先理解：飛機由許多系統合作</h4><p>發動機提供推力；機翼與操縱面協助飛機控制飛行；起落架支撐地面滑行與起降；電力系統則為不同設備供電。實際設計會因機型而異。</p><div class="callout">觀察一張客機側視圖：找出發動機、機翼、垂直尾翼和起落架，畫線標示它們的位置。</div></div>
+            <div class="lesson-step"><h4>小練習</h4><p>起飛和降落時，哪個部件會支撐飛機在地面滑行？</p></div>
+            <div class="quiz" data-unit="systems" data-answer="a"><h4>自我檢核｜在地面滑行時，主要由哪個部件支撐飛機？</h4><div class="choices"><label class="choice"><input type="radio" name="q-systems" value="a"> 起落架</label><label class="choice"><input type="radio" name="q-systems" value="b"> 機翼上的襟翼</label><label class="choice"><input type="radio" name="q-systems" value="c"> 客艙窗戶</label></div><div class="quiz-actions"><button class="btn btn-small btn-check" type="button">檢查答案</button><span class="feedback" aria-live="polite"></span></div><details class="hint"><summary>需要提示嗎？</summary><p>想想飛機停在停機坪上時，是哪些輪子接觸地面。</p></details></div>
+          </div>
+        </details>
+
+        <details class="unit" id="unit-english">
+          <summary><span class="unit-icon" aria-hidden="true">📘</span><span class="unit-title"><h3>04｜航空英文</h3><p>從常見零件名稱開始，練習讀懂短詞與簡單句</p></span><span class="unit-status" id="status-english">尚未完成</span><span class="unit-chevron" aria-hidden="true">⌄</span></summary>
+          <div class="unit-body">
+            <div class="lesson-step"><h4>本課詞彙</h4><p><strong>landing gear</strong>：起落架</p><p><strong>engine</strong>：發動機</p><p><strong>inspect</strong>：檢查</p><div class="callout">記憶小技巧：把單字和零件圖一起記，再試著用中文說明它在飛機上的位置。</div></div>
+            <div class="lesson-step"><h4>小練習</h4><p>讀句子：<em>Inspect the landing gear.</em> 這句話最接近什麼意思？</p></div>
+            <div class="quiz" data-unit="english" data-answer="b"><h4>自我檢核｜landing gear 是什麼？</h4><div class="choices"><label class="choice"><input type="radio" name="q-english" value="a"> 發動機</label><label class="choice"><input type="radio" name="q-english" value="b"> 起落架</label><label class="choice"><input type="radio" name="q-english" value="c"> 機翼</label></div><div class="quiz-actions"><button class="btn btn-small btn-check" type="button">檢查答案</button><span class="feedback" aria-live="polite"></span></div><details class="hint"><summary>需要提示嗎？</summary><p>landing gear 是飛機停在地面時由輪子和支架構成的部分。</p></details></div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="journal">
+      <div class="section-heading"><div><h2>我的學習紀錄</h2><p>記下今天做了什麼，也留下一個還想弄懂的問題。</p></div><span class="tag" id="weekly-total">本週已記錄 0 分鐘</span></div>
+      <div class="log-layout">
+        <form class="log-form" id="log-form">
+          <h3>新增一筆紀錄</h3><p>不用寫很多，幾句話就能看見自己的進步。</p>
+          <div class="form-row"><div class="field"><label for="log-date">日期</label><input id="log-date" name="date" type="date" required></div><div class="field"><label for="log-minutes">學習分鐘</label><input id="log-minutes" name="minutes" type="number" min="1" max="600" placeholder="例如 25" required></div></div>
+          <div class="field"><label for="log-topic">學習主題</label><select id="log-topic" name="topic" required><option value="">請選一項</option><option>數學與物理</option><option>基礎電學</option><option>飛機系統</option><option>航空英文</option><option>專題與學習紀錄</option></select></div>
+          <div class="field"><label for="log-note">今天學到什麼／還不確定什麼？</label><textarea id="log-note" name="note" placeholder="例如：我知道電壓除以電阻可以算出電流；還想知道不同飛機的供電方式。"></textarea></div>
+          <button class="btn btn-primary" type="submit">儲存學習紀錄</button>
+        </form>
+        <div class="log-list"><h3>最近的紀錄</h3><p>幫自己留一條看得見的學習軌跡。</p><div class="log-items" id="log-items"></div><div class="privacy-note">紀錄只儲存在目前這個瀏覽器的裝置中，不會同步到其他裝置。若清除瀏覽器資料，紀錄也會一併移除。</div></div>
+      </div>
+    </section>
+    <div class="privacy-note"><strong>學習安全提醒：</strong>網站練習以課本、示意圖、模型、模擬資料與低電壓套件為限。真實航空器的檢查或維修，須由合格人員依正式訓練和程序執行。</div>
+  </main>
+  <footer class="footer"><div class="shell footer-inner"><strong>Owen 的飛機維修基礎學習站</strong><span>先理解原理，再逐步累積專業能力。</span></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script>
+    (()=>{
+      const KEY='owenAircraftFoundations.v1';
+      const blank={completed:[],logs:[]};
+      let data;
+      try{data={...blank,...JSON.parse(localStorage.getItem(KEY)||'{}')};}catch{data={...blank};}
+      const save=()=>localStorage.setItem(KEY,JSON.stringify(data));
+      const names={math:'數學與物理',electric:'基礎電學',systems:'飛機系統',english:'航空英文'};
+      const toast=document.getElementById('toast');let toastTimer;
+      function say(message){toast.textContent=message;toast.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),2400);}
+      function updateProgress(){
+        const done=data.completed.length;document.getElementById('progress-count').textContent=`${done} / 4 單元`;
+        document.getElementById('progress-fill').style.width=`${done*25}%`;
+        document.querySelector('[role="progressbar"]').setAttribute('aria-valuenow',String(done));
+        document.getElementById('progress-message').textContent=done===4?'四個入門單元都完成了！挑一個你想再深入的主題吧。':done===0?'完成一個單元的小測驗，就能點亮一格進度。':`已完成 ${done} 個單元。繼續保持自己的步調。`;
+        Object.keys(names).forEach(id=>{const el=document.getElementById(`status-${id}`);const yes=data.completed.includes(id);el.textContent=yes?'已完成 ✓':'尚未完成';el.classList.toggle('done',yes);});
+      }
+      function weekTotal(){
+        const now=new Date();const monday=new Date(now);const day=(now.getDay()+6)%7;monday.setDate(now.getDate()-day);monday.setHours(0,0,0,0);
+        const mins=data.logs.filter(x=>new Date(`${x.date}T12:00:00`)>=monday).reduce((n,x)=>n+Number(x.minutes||0),0);
+        document.getElementById('weekly-total').textContent=`本週已記錄 ${mins} 分鐘`;
+      }
+      function renderLogs(){
+        const root=document.getElementById('log-items');root.replaceChildren();
+        const sorted=[...data.logs].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,8);
+        if(!sorted.length){const empty=document.createElement('div');empty.className='empty';empty.textContent='還沒有紀錄。完成一次學習後，新增第一筆吧！';root.append(empty);return;}
+        for(const item of sorted){const row=document.createElement('article');row.className='log-item';const head=document.createElement('div');const strong=document.createElement('strong');strong.textContent=item.topic;const meta=document.createElement('span');meta.textContent=`${item.date}・${item.minutes} 分鐘`;head.append(strong,meta);row.append(head);if(item.note){const note=document.createElement('p');note.textContent=item.note;row.append(note);}root.append(row);}
+      }
+      document.querySelectorAll('.quiz').forEach(quiz=>{
+        const button=quiz.querySelector('.btn-check');const feedback=quiz.querySelector('.feedback');
+        button.addEventListener('click',()=>{
+          const selected=quiz.querySelector('input[type="radio"]:checked');
+          if(!selected){feedback.className='feedback try';feedback.textContent='先選一個答案，再檢查看看。';return;}
+          const id=quiz.dataset.unit;
+          if(selected.value===quiz.dataset.answer){
+            feedback.className='feedback good';feedback.textContent='答對了！你已完成這個單元。';
+            if(!data.completed.includes(id)){data.completed.push(id);save();updateProgress();say(`${names[id]}單元已完成！`);}
+          }else{feedback.className='feedback try';feedback.textContent='再想一想，看看提示，然後再試一次。';}
+        });
+      });
+      const dateInput=document.getElementById('log-date');dateInput.value=new Date().toISOString().slice(0,10);
+      document.getElementById('log-form').addEventListener('submit',event=>{
+        event.preventDefault();const form=new FormData(event.currentTarget);
+        data.logs.push({date:String(form.get('date')),minutes:Number(form.get('minutes')),topic:String(form.get('topic')),note:String(form.get('note')||'').trim()});
+        save();renderLogs();weekTotal();event.currentTarget.reset();dateInput.value=new Date().toISOString().slice(0,10);say('學習紀錄已儲存。');
+      });
+      updateProgress();renderLogs();weekTotal();
+    })();
+  </script>
+</body>
+</html>
