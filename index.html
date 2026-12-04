@@ -13,6 +13,15 @@
     @media(max-width:560px){.shell{padding:0 15px}.topbar-inner{padding:11px 15px}.topbar small{display:none}.hero{padding:25px 0 20px}.hero h1{font-size:31px}.week-grid{grid-template-columns:1fr 1fr;gap:9px}.week-card{padding:12px}.section-heading{align-items:start;flex-direction:column}.form-row{grid-template-columns:1fr}.unit summary{padding:14px}.unit-body{padding:0 14px 14px}.footer-inner{display:block}.footer-inner span{display:block;margin-top:6px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
   </style>
+  <style>
+    .system-intro{display:grid;grid-template-columns:1.1fr .9fr;gap:16px;padding:20px;background:linear-gradient(115deg,#eaf5ff,#fff);border:1px solid var(--line);border-radius:18px;margin-bottom:15px}.system-intro h3{color:var(--navy);font-size:20px;line-height:1.35;margin:6px 0}.system-intro p{margin:0;color:var(--muted)}.system-question{align-self:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px}.system-question strong{display:block;color:var(--navy);margin-bottom:10px}.trace-line{display:flex;flex-wrap:wrap;align-items:center;gap:7px}.trace-line span{background:var(--sky);border-radius:8px;padding:6px 8px;color:#174e79;font-size:14px;font-weight:750}.trace-line b{color:var(--amber)}.system-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.system-card{background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:0 3px 14px rgba(18,48,78,.045);overflow:hidden}.system-card>summary{display:flex;align-items:center;gap:11px;cursor:pointer;padding:14px;list-style:none}.system-card>summary::-webkit-details-marker{display:none}.system-icon{width:42px;height:42px;display:grid;place-items:center;background:#edf6ff;border-radius:12px;font-size:22px;flex:none}.system-card>summary>span:nth-child(2){flex:1}.system-card strong{display:block;color:var(--navy);font-size:16px}.system-card small{display:block;color:var(--muted);font-size:13px}.system-card .unit-chevron{font-size:18px;flex:none}.system-card[open] .unit-chevron{transform:rotate(180deg)}.system-content{padding:0 14px 14px;border-top:1px solid #edf2f6}.system-content p{font-size:14px;color:#40566b;margin:10px 0 0}.system-content b{color:#24435e}.system-content .think{border-radius:9px;padding:9px 10px;background:#fff8e8;color:#59451d}.system-subheading{margin-top:26px}.section-heading h3{margin:0;color:var(--navy);font-size:20px}.phase-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}.phase-card{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}.phase-card>span{display:inline-grid;place-items:center;width:29px;height:29px;background:var(--navy);color:#fff;border-radius:50%;font-size:13px;font-weight:850}.phase-card h4{margin:9px 0 5px;color:var(--navy)}.phase-card p{margin:0;color:var(--muted);font-size:14px}.reasoning-panel{display:grid;grid-template-columns:1.15fr .85fr;gap:20px;margin-top:15px;padding:20px;background:#f0f7fc;border:1px solid #d5e5f0;border-radius:17px}.reasoning-panel h3{margin:5px 0 8px;color:var(--navy);font-size:20px;line-height:1.35}.reasoning-panel p{margin:0;color:#4d6275}.reasoning-panel ol{margin:0;padding:14px 14px 14px 37px;background:#fff;border-radius:12px;color:#344e65}.reasoning-panel li{padding:3px 0}.resource-row{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:13px;padding:15px 17px;background:#fff;border:1px solid var(--line);border-radius:14px}.resource-row strong{color:var(--navy)}.resource-row p{margin:3px 0 0;color:var(--muted);font-size:14px}.resource-row .btn{flex:none}
+    @media(max-width:900px){.system-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.phase-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:600px){.system-intro,.reasoning-panel{grid-template-columns:1fr}.system-grid,.phase-grid{grid-template-columns:1fr}.resource-row{align-items:flex-start;flex-direction:column}.resource-row .btn{width:100%}}
+    .hydraulic-lab{margin:24px 0 10px;padding:20px;background:linear-gradient(135deg,#eaf5ff 0%,#f8fbff 65%,#fff8e8 100%);border:1px solid #d3e4f1;border-radius:20px;box-shadow:var(--shadow)}.hydraulic-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;margin-bottom:14px}.hydraulic-head h3{margin:4px 0;color:var(--navy);font-size:22px}.hydraulic-head p{margin:0;color:var(--muted)}.hydraulic-lab-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(250px,.65fr);gap:14px;align-items:stretch}.hydraulic-diagram{background:#fff;border:1px solid #dce8f1;border-radius:16px;padding:10px;min-width:0}.hydraulic-diagram svg{display:block;width:100%;height:auto;min-height:280px}.hydraulic-detail{background:#fff;border:1px solid #dce8f1;border-radius:16px;padding:18px;display:flex;flex-direction:column;justify-content:center}.hydraulic-detail .part-kicker{font-size:13px;font-weight:800;color:var(--blue);letter-spacing:.04em}.hydraulic-detail h4{font-size:20px;color:var(--navy);margin:4px 0 8px}.hydraulic-detail p{margin:0;color:#40566b}.hydraulic-detail .prompt{margin-top:14px;padding:11px 12px;background:#fff8e8;border-radius:11px;color:#59451d;font-size:14px}.hydraulic-controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:13px}.hydraulic-controls .btn{padding:9px 13px}.hydraulic-steps{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.hydraulic-steps button{border:1px solid #cfdeea;background:#fff;border-radius:999px;padding:7px 11px;color:#31526e;font-size:14px;font-weight:700}.hydraulic-steps button:hover,.hydraulic-steps button[aria-pressed="true"]{background:#eaf5ff;border-color:#78aed3;color:#124d7d}.hydraulic-steps button:focus-visible,.hydraulic-diagram [tabindex="0"]:focus-visible{outline:3px solid #e7a62d;outline-offset:3px}.hydraulic-note{margin:11px 0 0;color:var(--muted);font-size:14px}.hydraulic-diagram .pipe{fill:none;stroke:#9aafbf;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}.hydraulic-diagram .pipe-return{stroke:#b7c6d2;stroke-width:6}.hydraulic-diagram .flow-line{fill:none;stroke:#1b83bd;stroke-width:4;stroke-dasharray:1 17;stroke-linecap:round;opacity:.9}.hydraulic-diagram .return-flow{stroke:#e0a12d}.hydraulic-diagram .flow-active{animation:hydraulicFlow 1.15s linear infinite}.hydraulic-diagram .component{cursor:pointer}.hydraulic-diagram .component .node{fill:#fff;stroke:#1765a3;stroke-width:3;transition:fill .2s,stroke-width .2s,transform .2s}.hydraulic-diagram .component .node-icon{font-size:20px;text-anchor:middle;dominant-baseline:central;pointer-events:none}.hydraulic-diagram .component .node-label{font:700 14px system-ui,-apple-system,"Segoe UI","Noto Sans TC",sans-serif;fill:#24435e;text-anchor:middle;pointer-events:none}.hydraulic-diagram .component.is-active .node{fill:#fff1cb;stroke:#d48a0b;stroke-width:5}.hydraulic-diagram .component:hover .node{fill:#eaf5ff}.hydraulic-diagram .diagram-caption{font:700 13px system-ui,-apple-system,"Segoe UI","Noto Sans TC",sans-serif;fill:#617487}.hydraulic-quiz{margin-top:13px;padding:14px 16px;border-radius:14px;background:#fff;border:1px solid #dce8f1}.hydraulic-quiz strong{color:var(--navy)}.hydraulic-quiz .choices{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:8px}.hydraulic-quiz .choice{font-size:14px}.hydraulic-quiz-result{min-height:24px;margin:7px 0 0;font-size:14px;font-weight:750}.hydraulic-quiz-result.good{color:var(--green)}.hydraulic-quiz-result.try{color:#9a5b08}
+    @keyframes hydraulicFlow{to{stroke-dashoffset:-36}}
+    @media(max-width:760px){.hydraulic-lab{padding:15px}.hydraulic-head{display:block}.hydraulic-lab-grid{grid-template-columns:1fr}.hydraulic-diagram svg{min-height:0}.hydraulic-quiz .choices{grid-template-columns:1fr}}
+    @media(prefers-reduced-motion:reduce){.hydraulic-diagram .flow-active{animation:none}}
+  </style>
 </head>
 <body>
   <header class="topbar">
@@ -36,7 +45,7 @@
       </aside>
     </div>
   </section>
-  <div class="nav-wrap"><nav class="shell nav" aria-label="主選單"><a href="#weekly">本週任務</a><a href="#units">四個入門單元</a><a href="#journal">學習紀錄</a></nav></div>
+  <div class="nav-wrap"><nav class="shell nav" aria-label="主選單"><a href="#weekly">本週任務</a><a href="#units">四個入門單元</a><a href="#system-guide">飛機系統深讀</a><a href="#journal">學習紀錄</a></nav></div>
 
   <main class="shell">
     <section class="section" id="weekly">
@@ -71,7 +80,7 @@
         </details>
 
         <details class="unit" id="unit-systems">
-          <summary><span class="unit-icon" aria-hidden="true">✈️</span><span class="unit-title"><h3>03｜飛機系統</h3><p>先從看得見的部件，建立整架飛機的系統圖</p></span><span class="unit-status" id="status-systems">尚未完成</span><span class="unit-chevron" aria-hidden="true">⌄</span></summary>
+          <summary><span class="unit-icon" aria-hidden="true">✈️</span><span class="unit-title"><h3>03｜飛機系統</h3><p>先認識主要部件，再到下方深入探索系統如何合作</p></span><span class="unit-status" id="status-systems">尚未完成</span><span class="unit-chevron" aria-hidden="true">⌄</span></summary>
           <div class="unit-body">
             <div class="lesson-step"><h4>先理解：飛機由許多系統合作</h4><p>發動機提供推力；機翼與操縱面協助飛機控制飛行；起落架支撐地面滑行與起降；電力系統則為不同設備供電。實際設計會因機型而異。</p><div class="callout">觀察一張客機側視圖：找出發動機、機翼、垂直尾翼和起落架，畫線標示它們的位置。</div></div>
             <div class="lesson-step"><h4>小練習</h4><p>起飛和降落時，哪個部件會支撐飛機在地面滑行？</p></div>
@@ -88,6 +97,65 @@
           </div>
         </details>
       </div>
+    </section>
+
+    <section class="section" id="system-guide">
+      <div class="section-heading"><div><h2>飛機系統深讀</h2><p>飛機不是一堆零件，而是多個系統互相支援。先理解「功能、主要部件、系統連結」，再逐步認識細節。</p></div><span class="tag">先學概念，不背維修程序</span></div>
+      <div class="system-intro">
+        <div><span class="eyebrow">系統思考的三個問題</span><h3>它要完成什麼？靠什麼運作？如何知道它正在工作？</h3><p>同一個系統可能包含機械、液壓、電氣與電子元件。各機型設計不同，以下是入門概念圖，實際配置以該機型的核准技術資料為準。</p></div>
+        <div class="system-question"><strong>看系統時試著追這條線</strong><div class="trace-line"><span>需求</span><b>→</b><span>能量／訊號</span><b>→</b><span>部件</span><b>→</b><span>指示與結果</span></div></div>
+      </div>
+
+      <div class="system-grid">
+        <details class="system-card" open><summary><span class="system-icon">🪽</span><span><strong>飛行操縱系統</strong><small>讓飛機改變姿態與方向</small></span><span class="unit-chevron">⌄</span></summary><div class="system-content"><p><b>主要部件：</b>副翼、升降舵、方向舵；襟翼、擾流板等輔助操縱面。</p><p><b>如何連結：</b>駕駛艙輸入經由機械連桿、液壓助力或電傳控制等方式，轉成操縱面動作；實際方式依機型而異。</p><p class="think">想一想：哪個操縱面主要讓機頭上仰或下俯？</p></div></details>
+        <details class="system-card"><summary><span class="system-icon">🔥</span><span><strong>發動機與推進</strong><small>產生推力，並支援部分機上設備</small></span><span class="unit-chevron">⌄</span></summary><div class="system-content"><p><b>主要部件：</b>進氣、壓縮、燃燒、渦輪與排氣等區段；渦輪發動機會讓氣流能量轉成推力。</p><p><b>如何連結：</b>燃油與空氣在發動機中形成能量轉換；部分機型也由發動機帶動發電機或泵浦。</p><p class="think">想一想：發動機的主要任務是提供推力，還是支撐飛機在地面？</p></div></details>
+        <details class="system-card"><summary><span class="system-icon">⛽</span><span><strong>燃油系統</strong><small>儲存並供應發動機所需燃油</small></span><span class="unit-chevron">⌄</span></summary><div class="system-content"><p><b>主要部件：</b>油箱、管路、泵、閥件、濾器與燃油量指示等，配置會因機型而不同。</p><p><b>如何連結：</b>燃油由油箱送往發動機，流量與狀態由相關設備監測；它與發動機運轉直接相關。</p><p class="think">想一想：若要理解燃油量指示，除了油箱還要認識哪些感測或顯示部件？</p></div></details>
+        <details class="system-card"><summary><span class="system-icon">🔋</span><span><strong>電力與航電系統</strong><small>供電、感測、顯示、通信與導航</small></span><span class="unit-chevron">⌄</span></summary><div class="system-content"><p><b>主要部件：</b>發電機、電池、配電匯流排、保護裝置、感測器、顯示器與通信／導航設備。</p><p><b>如何連結：</b>電力系統供應設備所需能源；航電系統接收感測資料、處理資訊，再以顯示或訊號呈現給機組。</p><p class="think">想一想：一個儀表畫面上的讀值，可能經過哪些「感測—處理—顯示」步驟？</p></div></details>
+        <details class="system-card"><summary><span class="system-icon">💧</span><span><strong>液壓與氣壓系統</strong><small>用受控制的流體或氣流傳遞力量</small></span><span class="unit-chevron">⌄</span></summary><div class="system-content"><p><b>主要部件：</b>依系統而異，常見概念包含泵、儲液槽、管路、閥件與作動器。</p><p><b>如何連結：</b>泵建立壓力，閥件控制流向，作動器把壓力轉成動作；部分機型以液壓協助操縱面、煞車或起落架作動。</p><p class="think">想一想：泵、管路、閥與作動器各自扮演什麼角色？</p></div></details>
+        <details class="system-card"><summary><span class="system-icon">🛞</span><span><strong>起落架與煞車</strong><small>支撐地面移動，協助起降與減速</small></span><span class="unit-chevron">⌄</span></summary><div class="system-content"><p><b>主要部件：</b>支柱、輪胎、煞車、轉向機構與收放機構等，依機型配置。</p><p><b>如何連結：</b>起落架承受地面載荷；煞車協助減速；大型飛機可能以液壓系統協助收放或煞車。</p><p class="think">想一想：起落架、輪胎和煞車在滑行、著陸時分別做什麼？</p></div></details>
+        <details class="system-card"><summary><span class="system-icon">🌡️</span><span><strong>環境與防護系統</strong><small>管理客艙環境，保護飛機與乘員</small></span><span class="unit-chevron">⌄</span></summary><div class="system-content"><p><b>主要部件：</b>空調與增壓、除冰／防冰、雨刷、火警偵測與滅火等系統。</p><p><b>如何連結：</b>感測器或偵測器回報狀態，控制設備維持設定條件或提供警示；不同機型使用的能源與配置不同。</p><p class="think">想一想：客艙增壓與除冰系統分別要處理什麼問題？</p></div></details>
+      </div>
+
+      <section class="hydraulic-lab" aria-labelledby="hydraulic-title">
+        <div class="hydraulic-head"><div><span class="eyebrow">互動系統圖｜點選零件探索</span><h3 id="hydraulic-title">液壓如何協助操縱面移動？</h3><p>跟著「控制訊號」與「液壓能量」兩條路徑，看看操縱輸入如何變成舵面動作。</p></div><span class="tag">概念模型</span></div>
+        <div class="hydraulic-lab-grid">
+          <div class="hydraulic-diagram">
+            <svg viewBox="0 0 760 390" role="group" aria-label="飛機液壓助力飛行控制概念示意圖">
+              <defs><marker id="arrowBlue" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#1b83bd"/></marker><marker id="arrowGold" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#e0a12d"/></marker></defs>
+              <text class="diagram-caption" x="28" y="30">控制訊號（駕駛輸入）</text><path d="M94 101H520V210" class="pipe" stroke="#7e9db4"/><path d="M94 101H520V210" class="flow-line" stroke="#7e9db4" marker-end="url(#arrowBlue)"/>
+              <text class="diagram-caption" x="28" y="186">壓力油路（供油）</text><path d="M170 244H273H438H520H590" class="pipe"/><path d="M170 244H273H438H520H590" class="flow-line" marker-end="url(#arrowBlue)"/>
+              <text class="diagram-caption" x="220" y="357">回油路（返回儲液槽）</text><path d="M590 293V329H170V274" class="pipe pipe-return"/><path d="M590 293V329H170V274" class="flow-line return-flow" marker-end="url(#arrowGold)"/>
+              <g class="component" data-part="pilot" tabindex="0" role="button" aria-label="駕駛操縱輸入"><circle class="node" cx="75" cy="101" r="30"/><text class="node-icon" x="75" y="101">操</text><text class="node-label" x="75" y="148">操縱輸入</text></g>
+              <g class="component" data-part="reservoir" tabindex="0" role="button" aria-label="儲液槽"><circle class="node" cx="170" cy="244" r="30"/><text class="node-icon" x="170" y="244">槽</text><text class="node-label" x="170" y="292">儲液槽</text></g>
+              <g class="component" data-part="pump" tabindex="0" role="button" aria-label="液壓泵"><circle class="node" cx="273" cy="244" r="30"/><text class="node-icon" x="273" y="244">泵</text><text class="node-label" x="273" y="292">液壓泵</text></g>
+              <g class="component" data-part="valve" tabindex="0" role="button" aria-label="控制閥"><circle class="node" cx="520" cy="244" r="30"/><text class="node-icon" x="520" y="244">閥</text><text class="node-label" x="520" y="292">控制閥</text></g>
+              <g class="component" data-part="filter" tabindex="0" role="button" aria-label="濾器與壓力監測"><circle class="node" cx="438" cy="244" r="30"/><text class="node-icon" x="438" y="244">濾</text><text class="node-label" x="438" y="292">濾器／監測</text></g>
+              <g class="component" data-part="actuator" tabindex="0" role="button" aria-label="液壓作動器"><circle class="node" cx="590" cy="244" r="34"/><text class="node-icon" x="590" y="244">作</text><text class="node-label" x="590" y="292">作動器</text></g>
+              <path d="M625 228L674 193L692 207L646 245" fill="#d8e8f4" stroke="#1765a3" stroke-width="3"/><path d="M626 253L681 270L690 252" fill="#f3c66e" stroke="#a76a0b" stroke-width="3"/><text class="node-label" x="678" y="300">操縱面</text>
+              <text class="diagram-caption" x="530" y="35">示意方向，不代表特定機型</text>
+            </svg>
+            <div class="hydraulic-steps" aria-label="選擇系統部件">
+              <button type="button" data-part="pilot" aria-pressed="false">操縱輸入</button><button type="button" data-part="reservoir" aria-pressed="true">儲液槽</button><button type="button" data-part="pump" aria-pressed="false">液壓泵</button><button type="button" data-part="valve" aria-pressed="false">控制閥</button><button type="button" data-part="filter" aria-pressed="false">濾器／監測</button><button type="button" data-part="actuator" aria-pressed="false">作動器與舵面</button>
+            </div>
+          </div>
+          <aside class="hydraulic-detail" aria-live="polite" aria-atomic="true"><span class="part-kicker" id="hydraulic-kicker">部件 1｜能量起點</span><h4 id="hydraulic-part-title">儲液槽</h4><p id="hydraulic-part-text">儲存液壓油，並為系統提供油液來源。不同機型的儲液槽、泵與管路配置並不相同。</p><div class="prompt" id="hydraulic-part-prompt">想一想：泵要從哪裡取得液壓油？</div></aside>
+        </div>
+        <div class="hydraulic-controls"><button class="btn btn-primary" id="hydraulic-play" type="button" aria-pressed="false">播放油液流向</button><span class="hydraulic-note" id="hydraulic-status" aria-live="polite">先點選圖中的任一部件，或按下方按鈕播放流程。</span></div>
+        <div class="hydraulic-quiz"><strong>小挑戰｜哪個部件把液壓壓力轉成實際的機械動作？</strong><div class="choices"><label class="choice"><input type="radio" name="hydraulic-check" value="pump"> 液壓泵</label><label class="choice"><input type="radio" name="hydraulic-check" value="actuator"> 作動器</label><label class="choice"><input type="radio" name="hydraulic-check" value="reservoir"> 儲液槽</label></div><button class="btn btn-small btn-check" id="hydraulic-check" type="button">檢查答案</button><p class="hydraulic-quiz-result" id="hydraulic-result" aria-live="polite"></p></div>
+        <p class="hydraulic-note">安全與機型提醒：這是用來理解基本原理的概念圖。實際系統可能採不同的泵、閥、備援與控制方式；飛行器檢查或維修須依該機型核准資料，由合格且獲授權人員執行。</p>
+      </section>
+
+      <div class="section-heading system-subheading"><div><h3>把系統放回飛行旅程中</h3><p>每個階段都有多個系統一起工作；這是概念學習，不是操作或檢查程序。</p></div></div>
+      <div class="phase-grid">
+        <article class="phase-card"><span>01</span><h4>地面準備與滑行</h4><p>電力與航電顯示、發動機運轉、轉向、煞車與起落架狀態。</p></article>
+        <article class="phase-card"><span>02</span><h4>起飛與爬升</h4><p>推進、飛行操縱、襟翼設定，以及起落架收放等系統互相配合。</p></article>
+        <article class="phase-card"><span>03</span><h4>巡航</h4><p>發動機持續提供推力；供電、航電、客艙環境與防護系統持續運作。</p></article>
+        <article class="phase-card"><span>04</span><h4>進場與著陸</h4><p>飛行操縱面調整飛行姿態；起落架、輪胎與煞車支援接地與減速。</p></article>
+      </div>
+
+      <div class="reasoning-panel"><div><span class="eyebrow">模擬思考練習</span><h3>座艙出現「起落架狀態指示不一致」時，怎麼開始思考？</h3><p>先描述看到的現象，再指出可能相關的系統和資訊來源。初學者不應自行判斷可否放行或嘗試處置；真實工作要依核准資料、訓練與授權程序進行。</p></div><ol><li>記下：哪個指示與預期不同？</li><li>連結：起落架、位置感測與顯示屬於哪些系統？</li><li>查證：要依哪一型機的核准技術資料與程序？</li><li>安全：交由具資格與授權的人員處理。</li></ol></div>
+
+      <div class="resource-row"><div><strong>想讀更完整的系統教材？</strong><p>FAA《航空維修技術員手冊—機體》涵蓋操縱、起落架、液壓與氣壓、燃油、電力等主題，適合後續查閱。</p></div><a class="btn btn-secondary" href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-31B_Aviation_Maintenance_Technician_Handbook.pdf" target="_blank" rel="noopener noreferrer">開啟 FAA 英文手冊</a></div>
     </section>
 
     <section class="section" id="journal">
@@ -147,6 +215,21 @@
           }else{feedback.className='feedback try';feedback.textContent='再想一想，看看提示，然後再試一次。';}
         });
       });
+      const hydraulicParts={
+        pilot:{title:'駕駛操縱輸入',kicker:'控制訊號｜使用者輸入',text:'駕駛員移動操縱裝置，輸入代表希望飛機如何改變姿態。這是控制訊號的起點，不一定直接提供移動操縱面的力量。',prompt:'想一想：操縱輸入要如何告訴控制閥「往哪個方向動」？'},
+        reservoir:{title:'儲液槽',kicker:'部件 1｜能量起點',text:'儲存液壓油，並為系統提供油液來源。不同機型的儲液槽、泵與管路配置並不相同。',prompt:'想一想：泵要從哪裡取得液壓油？'},
+        pump:{title:'液壓泵',kicker:'部件 2｜建立流動與壓力',text:'泵讓液壓油在系統中流動，形成可供使用的液壓能量。泵由何種動力來源帶動、如何備援，會依機型設計而異。',prompt:'想一想：若沒有泵提供能量，作動器還能靠什麼推動？'},
+        valve:{title:'控制閥',kicker:'部件 4｜決定流向',text:'控制閥依控制訊號安排液壓油流向，讓作動器往需要的方向移動。圖中把控制訊號與壓力油路分開，是為了看清它們各自的角色。',prompt:'想一想：閥若改變油液流向，作動器的方向可能如何改變？'},
+        filter:{title:'濾器與壓力監測',kicker:'部件 3｜維持與觀察狀態',text:'濾器可協助控制油液中的污染物；監測元件可提供系統狀態資訊。實際配置與檢查方式須查閱特定機型資料。',prompt:'想一想：為什麼液壓系統需要注意油液清潔與狀態？'},
+        actuator:{title:'作動器與操縱面',kicker:'部件 5｜能量轉成動作',text:'液壓作動器把液壓能量轉換成機械位移，再透過連結機構帶動操縱面。圖中的操縱面只是示意，並非特定飛機零件配置。',prompt:'想一想：泵和作動器的功能有什麼不同？'}
+      };
+      const flowOrder=['pilot','reservoir','pump','filter','valve','actuator'];let flowTimer=null;let flowIndex=0;
+      function selectHydraulicPart(id){const part=hydraulicParts[id];if(!part)return;document.getElementById('hydraulic-kicker').textContent=part.kicker;document.getElementById('hydraulic-part-title').textContent=part.title;document.getElementById('hydraulic-part-text').textContent=part.text;document.getElementById('hydraulic-part-prompt').textContent=part.prompt;document.querySelectorAll('.hydraulic-steps button').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.part===id)));document.querySelectorAll('.hydraulic-diagram .component').forEach(node=>node.classList.toggle('is-active',node.dataset.part===id));}
+      function stopHydraulicFlow(){clearInterval(flowTimer);flowTimer=null;document.querySelectorAll('.hydraulic-diagram .flow-line').forEach(line=>line.classList.remove('flow-active'));document.getElementById('hydraulic-play').setAttribute('aria-pressed','false');document.getElementById('hydraulic-play').textContent='播放油液流向';}
+      function startHydraulicFlow(){stopHydraulicFlow();flowIndex=0;const status=document.getElementById('hydraulic-status');const button=document.getElementById('hydraulic-play');button.setAttribute('aria-pressed','true');button.textContent='停止流程';const advance=()=>{const id=flowOrder[flowIndex];selectHydraulicPart(id);document.querySelectorAll('.hydraulic-diagram .flow-line').forEach(line=>line.classList.add('flow-active'));status.textContent=`流程 ${flowIndex+1}／${flowOrder.length}：${hydraulicParts[id].title}。點選任一部件可暫停並閱讀說明。`;flowIndex=(flowIndex+1)%flowOrder.length;};advance();flowTimer=setInterval(advance,1800);}
+      document.querySelectorAll('.hydraulic-steps button,.hydraulic-diagram .component').forEach(item=>{const activate=()=>{stopHydraulicFlow();selectHydraulicPart(item.dataset.part);document.getElementById('hydraulic-status').textContent=`正在探索：${hydraulicParts[item.dataset.part].title}`;};item.addEventListener('click',activate);item.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();activate();}});});
+      document.getElementById('hydraulic-play').addEventListener('click',event=>{if(event.currentTarget.getAttribute('aria-pressed')==='true'){stopHydraulicFlow();document.getElementById('hydraulic-status').textContent='流程已暫停。可點選圖中部件，繼續探索。';}else startHydraulicFlow();});
+      document.getElementById('hydraulic-check').addEventListener('click',()=>{const selected=document.querySelector('input[name="hydraulic-check"]:checked');const result=document.getElementById('hydraulic-result');result.className='hydraulic-quiz-result';if(!selected){result.classList.add('try');result.textContent='先選一個答案，再檢查看看。';return;}if(selected.value==='actuator'){result.classList.add('good');result.textContent='答對了！作動器把液壓能量轉成機械動作；泵負責提供流動與壓力。';}else{result.classList.add('try');result.textContent='再試一次：比較「提供液壓能量」和「把能量轉成位移」這兩個功能。';}});
       const dateInput=document.getElementById('log-date');dateInput.value=new Date().toISOString().slice(0,10);
       document.getElementById('log-form').addEventListener('submit',event=>{
         event.preventDefault();const form=new FormData(event.currentTarget);
